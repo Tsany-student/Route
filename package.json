@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://USERNAME.github.io/Route/",
+  "homepage": "https://Tsany-student.github.io/Route/",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
